@@ -8,6 +8,6 @@ Benvenuti nella documentazione del progetto **Termostato con Arduino**. Questo s
 - [Hardware](Hardware)
 - [Software](Software)
 - [Installazione e Setup](Installazione)
-- [Codice e Implementazione](Codice)
+- [Codice e Implementazione](https://github.com/CristianGamma0/TemperaturaProg)
 - [Gestione del Progetto e Contributi](ProjectManagement)
 - [FAQ e Risoluzione Problemi](FAQ)

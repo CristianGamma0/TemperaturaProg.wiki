@@ -12,7 +12,7 @@ Verifica che la porta specificata (es. "COM7") nel codice Python corrisponda a q
 Verifica che il thread per l'acquisizione dei dati stia funzionando correttamente e che la comunicazione seriale non presenti errori.
 
 ### Come posso contribuire al progetto?
-Consulta la pagina [Gestione del Progetto e Contributi](ProjectManagement.md) per le linee guida e le informazioni utili.
+Consulta la pagina [Gestione del Progetto e Contributi](ProjectManagement) per le linee guida e le informazioni utili.
 
 ## Risoluzione Problemi Comuni
 

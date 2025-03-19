@@ -1,4 +1,4 @@
-# Termostato con Arduino - Wiki
+# Termometro con Arduino - Wiki
 
 Benvenuti nella documentazione del progetto **Termostato con Arduino**. Questo sistema, basato su Arduino e Python, monitora in tempo reale la temperatura e l’umidità, gestisce l'accensione dei LED in base a soglie predefinite e salva lo storico dei dati in un file JSON.
 

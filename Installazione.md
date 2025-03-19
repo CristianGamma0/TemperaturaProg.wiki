@@ -7,7 +7,7 @@
 
 2. **Programmazione:**
    - Apri l'**Arduino IDE**.
-   - Inserisci lo sketch Arduino (vedi [Codice Arduino](Codice#codice-arduino)) che:
+   - Inserisci lo sketch Arduino (vedi [Codice Arduino](Sensore.ino)) che:
      - Legge la temperatura e l'umidità dal sensore.
      - Invia i dati tramite porta seriale.
      - Controlla il LED in base a una soglia predefinita.

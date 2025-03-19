@@ -17,7 +17,7 @@ Il sistema è diviso in due parti principali:
 1. **Codice Arduino:**  
    - Legge la temperatura e l’umidità dal sensore DHT11.
    - Invia i dati tramite la porta seriale in formato "temperatura;umidità".
-   - Controlla un LED (connesso al pin 3) in base alla soglia di temperatura.
+   - Controlla due LED (connessi al pin 3 attraverso il relè) in base alla soglia di temperatura.
 
 2. **Applicazione Python:**  
    - Riceve i dati dalla porta seriale.

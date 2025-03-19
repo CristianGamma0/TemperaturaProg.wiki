@@ -4,10 +4,10 @@ Benvenuti nella documentazione del progetto **Termostato con Arduino**. Questo s
 
 ## Indice
 
-- [Overview](Overview.md)
-- [Hardware](Hardware.md)
-- [Software](Software.md)
-- [Installazione e Setup](Installazione.md)
-- [Codice e Implementazione](Codice.md)
-- [Gestione del Progetto e Contributi](ProjectManagement.md)
-- [FAQ e Risoluzione Problemi](FAQ.md)
+- [Overview](Overview)
+- [Hardware](Hardware)
+- [Software](Software)
+- [Installazione e Setup](Installazione)
+- [Codice e Implementazione](Codice)
+- [Gestione del Progetto e Contributi](ProjectManagement)
+- [FAQ e Risoluzione Problemi](FAQ)
